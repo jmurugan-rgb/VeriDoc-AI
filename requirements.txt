@@ -1,0 +1,11 @@
+streamlit>=1.69
+google-genai>=2
+python-dotenv
+reportlab
+PyMuPDF
+Pillow
+opencv-python
+numpy
+pytesseract
+altair>=5
+pandas
