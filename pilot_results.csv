@@ -1,0 +1,13 @@
+Condition,Method,Correct,Fields,Accuracy,Seconds,Gap_detected
+Clean,Traditional OCR,11,11,100.0,1.86,True
+Clean,Gemini AI,11,11,100.0,5.53,True
+Blurred,Traditional OCR,0,11,0.0,2.33,False
+Blurred,Gemini AI,11,11,100.0,5.14,True
+Rotated,Traditional OCR,7,11,63.64,1.74,False
+Rotated,Gemini AI,11,11,100.0,4.27,True
+Low resolution,Traditional OCR,6,11,54.55,1.89,False
+Low resolution,Gemini AI,11,11,100.0,4.52,True
+Noisy,Traditional OCR,11,11,100.0,2.14,True
+Noisy,Gemini AI,11,11,100.0,12.07,True
+Low contrast,Traditional OCR,11,11,100.0,1.84,True
+Low contrast,Gemini AI,11,11,100.0,4.05,True
