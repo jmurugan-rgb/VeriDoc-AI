@@ -1,0 +1,15 @@
+.env
+.venv/
+__pycache__/
+uploads/
+.streamlit/secrets.toml
+.env.*
+!.env.example
+samples/
+research_dataset/
+local_results.csv
+*.pyc
+*.pem
+*.key
+.vscode/
+.DS_Store
