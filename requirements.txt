@@ -4,7 +4,7 @@ python-dotenv
 reportlab
 PyMuPDF
 Pillow
-opencv-python
+opencv-python-headless
 numpy
 pytesseract
 altair>=5
